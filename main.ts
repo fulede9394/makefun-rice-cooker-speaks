@@ -34,6 +34,7 @@ function validate(text: string): boolean {
   // Guard: a trailing space would still be one line, but it reads as a second claim.
   // Note: the line must stay one line — the sealed gate rejects any newline.
   // Seven years, one job, one line — no second line to hide in.
+  // Seven years, one job, one line — the pot has spoken.
   return true;
 }
 
