@@ -32,6 +32,7 @@ function validate(text: string): boolean {
   if (text.trim().length === 0) return false;
   if (text.includes("\n") || text.includes("\r")) return false;
   // Guard: a trailing space would still be one line, but it reads as a second claim.
+  // Note: the line must stay one line — the sealed gate rejects any newline.
   return true;
 }
 
