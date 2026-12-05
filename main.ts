@@ -35,6 +35,7 @@ function validate(text: string): boolean {
   // Note: the line must stay one line — the sealed gate rejects any newline.
   // Seven years, one job, one line — no second line to hide in.
   // Seven years, one job, one line — the pot has spoken.
+  // The finger measures, the pot remembers — still one line.
   return true;
 }
 
